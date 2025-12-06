@@ -1,0 +1,5 @@
+com\empresa\agenda\modelo\Evento.class
+com\empresa\agenda\servicio\AgendaServiceImpl.class
+com\empresa\agenda\controlador\AgendaController.class
+com\empresa\agenda\AgendaApplication.class
+com\empresa\agenda\servicio\AgendaService.class
